@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm M.A. Refana! 👋
 
-<!--
-**RefanaAnalytics/RefanaAnalytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I come from a Non-IT academic background and am passionate about transitioning into the IT industry, especially the field of Data Analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have a strong interest in exploring data, discovering meaningful insights, and turning raw data into valuable information.
+
+I am continuously learning and developing my skills in:
+
+- Advanced Microsoft Excel
+- Power Query
+- SQL
+- Data Cleaning
+- Data Visualization
+- Statistics
+
+My goal is to become a skilled Data Analyst and build a career in the world of data.
+
+Learning Today, Growing Through Data! 🚀
